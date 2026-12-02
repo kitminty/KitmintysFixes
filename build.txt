@@ -1,0 +1,3 @@
+displayName = Kitminty&#39;s Fixes
+author = Kitminty
+version = 0.1

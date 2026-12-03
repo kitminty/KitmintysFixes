@@ -1,1 +1,10 @@
-Modify this file with a description of your mod.
+Fixes a few problems in The Infernal Eclipse of Ragnarok
+
+Todo:
+Dreadnautalus infinite spawning
+bareft vassal is unkillable sometimes
+
+not teleporting to surface
+because the teleporting to spawn is based on the client and not built for server
+
+skeletron teleports to hell

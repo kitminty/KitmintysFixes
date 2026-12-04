@@ -56,7 +56,17 @@ namespace KitmintysFixes
                         Vector2 spawnWorldPos = new Point(spawnTileX, spawnTileY).ToWorldCoordinates(8f, 0f) - new Vector2(player.width / 2f, player.height);
                         
                         player.Teleport(spawnWorldPos, TeleportationStyleID.RecallPotion);
-                        NetMessage.SendData(MessageID.TeleportEntity, -1, -1, null, 0, player.whoAmI, spawnWorldPos.X, spawnWorldPos.Y, TeleportationStyleID.DebugTeleport);
+                        NetMessage.SendData(
+                            MessageID.TeleportEntity, 
+                            -1, 
+                            -1, 
+                            null, 
+                            0, 
+                            player.whoAmI, 
+                            spawnWorldPos.X, 
+                            spawnWorldPos.Y, 
+                            TeleportationStyleID.DebugTeleport //change this later if you want particles and sound
+                        );
                     }
                 }
             }

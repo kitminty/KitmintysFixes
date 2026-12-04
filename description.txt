@@ -5,7 +5,7 @@ To Fix:
 
 2. Bareft vassal is unkillable sometimes
 
-3. Skeletron teleports to hell
+3. Skeletron teleports to hell and then back
 
 4. Lunatic cultist spawns 2 times on different waves
 

@@ -1,3 +1,4 @@
-displayName = Kitminty&#39;s Fixes
+displayName = Kitminty's Fixes
 author = Kitminty
-version = 0.1
+version = 0.1.1
+modReferences = InfernalEclipseAPI

@@ -1,12 +1,14 @@
 Fixes a few problems in The Infernal Eclipse of Ragnarok
 
 To Fix:
-Dreadnautalus infinite spawning
+1. Dreadnautalus infinite spawning
 
-Bareft vassal is unkillable sometimes
+2. Bareft vassal is unkillable sometimes
 
-Not teleporting to surface because the teleporting to spawn is based on the client and not built for server
+3. Not teleporting to surface because the teleporting to spawn is based on the client and not built for server
 
-Skeletron teleports to hell
+4. Skeletron teleports to hell
 
-Lunatic cultist spawns 2 times on different waves
+5. Lunatic cultist spawns 2 times on different waves
+
+6. Bossrush Fog is offset sometimes

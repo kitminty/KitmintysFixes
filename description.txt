@@ -5,10 +5,8 @@ To Fix:
 
 2. Bareft vassal is unkillable sometimes
 
-3. Not teleporting to surface because the teleporting to spawn is based on the client and not built for server
+3. Skeletron teleports to hell
 
-4. Skeletron teleports to hell
+4. Lunatic cultist spawns 2 times on different waves
 
-5. Lunatic cultist spawns 2 times on different waves
-
-6. Bossrush Fog is offset sometimes
+5. Bossrush Fog is offset sometimes

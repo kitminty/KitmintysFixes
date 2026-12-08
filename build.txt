@@ -1,4 +1,4 @@
 displayName = Kitminty's Fixes
 author = Kitminty
-version = 0.1.1
-modReferences = InfernalEclipseAPI
+version = 0.1.2
+modReferences = InfernalEclipseAPI, CalamityMod

@@ -5,8 +5,4 @@ To Fix:
 
 2. Lunatic cultist spawns 2 times on different waves
 
-3. Bossrush Fog is offset sometimes
-
-4. Bossrush just doesnt end sometimes i think because it doesnt get to calamitas
-
-5. Bossrush reward given everytime i leave and rejoin 
+3. Bossrush reward given everytime i leave and rejoin 

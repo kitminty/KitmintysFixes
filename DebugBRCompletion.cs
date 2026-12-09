@@ -1,4 +1,4 @@
-﻿using CalamityMod;
+﻿using static CalamityMod.Events.BossRushEvent;
 using Terraria;
 using Terraria.ModLoader;
 using Terraria.GameInput;
@@ -11,7 +11,7 @@ public class DebugBRCompletion : ModPlayer
     {
         if (KitmintysFixes.DebugBRCompletion.JustPressed)
         {
-            Main.NewText(DownedBossSystem.downedBossRush);
+            Main.NewText(BossRushActive);
         }
     }
 }

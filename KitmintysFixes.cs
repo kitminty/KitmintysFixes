@@ -1,12 +1,10 @@
 using Terraria.ModLoader;
 
-namespace KitmintysFixes
+namespace KitmintysFixes;
+public class KitmintysFixes : Mod
 {
-	public class KitmintysFixes : Mod
-	{
-		internal static ModKeybind DebugBRCompletion;
-		public override void Load() { 
-			DebugBRCompletion = KeybindLoader.RegisterKeybind(this, "DebugBRCompletion", "N");
-		}
+	internal static ModKeybind DebugBRCompletion;
+	public override void Load() { 
+		DebugBRCompletion = KeybindLoader.RegisterKeybind(this, "DebugBRCompletion", "N");
 	}
 }

@@ -1,19 +1,19 @@
 Fixes a few problems in The Infernal Eclipse of Ragnarok
 
 Fixed Problems: 
-1. Not teleporting to surface because the teleporting to spawn is based on the client and not built for server
+1. Not teleporting to surface because BossRush teleporting to spawn is based on the client and not built for server
 
-2. Dreadnautalus infinite spawning (Fixed by Disabling it)
+2. Dreadnautalus infinite spawning (Fixed by Removing From BossRush)
+
+3. Bereft Vassal unkillable (Fixed by Removing From BossRush)
 
 To Fix: 
-1. Bareft vassal is unkillable sometimes: add to config 
+1. Skeletron teleports to hell and then back
 
-2. Skeletron teleports to hell and then back
+2. Lunatic cultist spawns 2 times on different waves
 
-3. Lunatic cultist spawns 2 times on different waves
+3. Bossrush Fog is offset sometimes
 
-4. Bossrush Fog is offset sometimes
+4. Bossrush just doesnt end sometimes i think because it doesnt get to calamitas
 
-5. Bossrush just doesnt end sometimes i think because it doesnt get to calamitas
-
-6. Bossrush reward given everytime i leave and rejoin 
+5. Bossrush reward given everytime i leave and rejoin 

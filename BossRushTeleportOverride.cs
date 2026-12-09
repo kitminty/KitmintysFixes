@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Reflection;
+using InfernalEclipseAPI.Core.Systems.BossRush;
 using MonoMod.RuntimeDetour;
 using Terraria;
 using Terraria.ID;
@@ -13,9 +14,7 @@ public class BossRushTeleportOverride : ModSystem
 
     public override void Load()
     {
-        Type targetType = InfernalEclipseAPI.InfernalEclipseAPI.Instance.Code.GetType("InfernalEclipseAPI.Core.Systems.BossRush.BossRushTeleports");
-            
-        MethodInfo targetMethod = targetType?.GetMethod("BringPlayersBackToSpawn", BindingFlags.Public | BindingFlags.Static);
+        MethodInfo targetMethod = typeof(BossRushTeleports).GetMethod("BringPlayersBackToSpawn", BindingFlags.Public | BindingFlags.Static);
 
         if (targetMethod != null)
         {

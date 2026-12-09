@@ -1,4 +1,4 @@
-Fixes a few problems in The Infernal Eclipse of Ragnarok
+Fixes a few problems in The Infernal Eclipse of Ragnarok when using a multiplayer dedicated server
 
 Fixed Problems: 
 1. Not teleporting to surface because BossRush teleporting to spawn is based on the client and not built for server
@@ -7,9 +7,12 @@ Fixed Problems:
 
 3. Bereft Vassal unkillable (Fixed by Removing From BossRush)
 
-4. Bossrush reward given everytime i leave and rejoin 
+4. Bossrush reward given everytime you leave and rejoin
+
+5. Brain of Cthulhu is bugged (Fixed by Removing From BossRush)
+
+6. Skeletron teleports to you hell and then back
 
 To Fix: 
-1. Skeletron teleports to hell and then back
 
-2. Lunatic cultist spawns 2 times on different waves
+1. Lunatic cultist spawns 2 times on different waves

@@ -7,9 +7,9 @@ Fixed Problems:
 
 3. Bereft Vassal unkillable (Fixed by Removing From BossRush)
 
+4. Bossrush reward given everytime i leave and rejoin 
+
 To Fix: 
 1. Skeletron teleports to hell and then back
 
 2. Lunatic cultist spawns 2 times on different waves
-
-3. Bossrush reward given everytime i leave and rejoin 

@@ -11,18 +11,9 @@
 	  <Reference Include="CalamityMod">
 	    <HintPath>lib\CalamityMod.dll</HintPath>
 	  </Reference>
-	</ItemGroup>
-	<ItemGroup>
-	  <Compile Remove="lib\**" />
-	</ItemGroup>
-	<ItemGroup>
-	  <EmbeddedResource Remove="lib\**" />
-	</ItemGroup>
-	<ItemGroup>
-	  <AdditionalFiles Remove="lib\**" />
-	</ItemGroup>
-	<ItemGroup>
-	  <None Remove="lib\**" />
+	  <Reference Include="InfernalEclipseAPI">
+	    <HintPath>lib\InfernalEclipseAPI.dll</HintPath>
+	  </Reference>
 	</ItemGroup>
 
 	<!-- References -->

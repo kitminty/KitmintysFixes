@@ -1,6 +1,4 @@
 Fixes a few problems in The Infernal Eclipse of Ragnarok
 
 To Fix:
-1. Skeletron teleports to hell and then back
-
-2. Lunatic cultist spawns 2 times on different waves
+1. Lunatic cultist spawns 2 times on different waves

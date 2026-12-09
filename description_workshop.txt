@@ -13,6 +13,6 @@ Fixed Problems:
 
 6. Skeletron teleports to you hell and then back
 
-To Fix: 
+7. Lunatic cultist spawns 2 times on different waves
 
-1. Lunatic cultist spawns 2 times on different waves
+To Fix: 

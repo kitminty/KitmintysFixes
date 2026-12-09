@@ -1,4 +1,1 @@
 Fixes a few problems in The Infernal Eclipse of Ragnarok
-
-To Fix:
-1. Lunatic cultist spawns 2 times on different waves

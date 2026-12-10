@@ -17,6 +17,7 @@ public class BossRushBossRemover : ModSystem
     public override void PostSetupContent()
     {
         Bosses.RemoveAll(b => b.EntityID == NPCType<BereftVassal>() || b.EntityID == NPCID.BloodNautilus || b.EntityID == NPCID.BrainofCthulhu || b.EntityID == NPCID.SkeletronHead || b.EntityID == NPCID.CultistBoss);
+        
         for (int i = 0; i < Bosses.Count; i++)
         {
             if (Bosses[i].EntityID == NPCType<AstrumDeusHead>())

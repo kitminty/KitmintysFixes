@@ -34,7 +34,7 @@ public class BossRushBossRemover : ModSystem
             
             else if (Bosses[i].EntityID == NPCType<SlimeGodCore>())
             {
-                Bosses.Insert(1 , new Boss(NPCID.SkeletronHead, TimeChangeContext.Night, type =>
+                Bosses.Insert(i+1 , new Boss(NPCID.SkeletronHead, TimeChangeContext.Night, type =>
                 {
                     Player player = Main.player[ClosestPlayerToWorldCenter];
                     int sans = NPC.NewNPC(new EntitySource_WorldEvent(), (int)(player.position.X + Main.rand.Next(-100, 101)), (int)(player.position.Y - 400f), type, 1);

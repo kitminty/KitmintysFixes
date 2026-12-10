@@ -33,7 +33,9 @@ public class SlimeGodTeleportFix : ModSystem
     public override void Unload()
     {
         _onBossKillHook?.Dispose();
+        _onBossKillHook = null;
         _underworldHook?.Dispose();
+        _underworldHook = null;
     }
 
     private static void OnBossKill_Detour(Action<NPC, Mod> orig, NPC npc, Mod mod)

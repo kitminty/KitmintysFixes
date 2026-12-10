@@ -7,6 +7,8 @@ using Terraria;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
+using CalamityMod.NPCs.ExoMechs;
+using CalamityMod.NPCs.ExoMechs.Apollo;
 using static CalamityMod.Events.BossRushEvent;
 using static Terraria.ModLoader.ModContent;
 
@@ -43,6 +45,12 @@ public class BossRushBossRemover : ModSystem
                     CalamityUtils.BossAwakenMessage(sans);
                 }, permittedNPCs: NPCID.SkeletronHand));
             }
+        }
+        
+        if (BossIDsAfterDeath.TryGetValue(NPCType<Apollo>(), out int[] exoIDs))
+        {
+            BossIDsAfterDeath[NPCType<Draedon>()] = exoIDs;
+            BossIDsAfterDeath.Remove(NPCType<Apollo>());
         }
     }
 }

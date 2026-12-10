@@ -45,12 +45,13 @@ public class BossRushTeleportOverride : ModSystem
             {
                 if (player.active && !player.dead)
                 {
-                    int spawnTileX = Main.spawnTileX;
-                    int spawnTileY = Main.spawnTileY;
+                    bool hasBed = player.SpawnX >= 0 && player.SpawnY >= 0 && Player.CheckSpawn(player.SpawnX, player.SpawnY);
+                    int spawnTileX = hasBed ? player.SpawnX : Main.spawnTileX;
+                    int spawnTileY = hasBed ? player.SpawnY : Main.spawnTileY;
                     
                     Vector2 spawnWorldPos = new Point(spawnTileX, spawnTileY).ToWorldCoordinates(8f, 0f) - new Vector2(player.width / 2f, player.height);
                     
-                    player.Teleport(spawnWorldPos, TeleportationStyleID.RecallPotion);
+                    player.Teleport(spawnWorldPos, TeleportationStyleID.DebugTeleport);
                     NetMessage.SendData(
                         MessageID.TeleportEntity, 
                         -1, 
@@ -60,7 +61,7 @@ public class BossRushTeleportOverride : ModSystem
                         player.whoAmI, 
                         spawnWorldPos.X, 
                         spawnWorldPos.Y, 
-                        TeleportationStyleID.DebugTeleport //change this later if you want particles and sound
+                        TeleportationStyleID.DebugTeleport
                     );
                 }
             }

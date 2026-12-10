@@ -15,6 +15,6 @@ Fixed Problems:
 
 7. Lunatic cultist spawns 2 times on different waves
 
-To Fix: 
+8. it sometimes goes over 100% even before calamatas
 
-1. it sometimes goes over 100% even before calamatas
+To Fix: 

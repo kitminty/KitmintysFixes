@@ -1,4 +1,4 @@
-Fixes a few problems in The Infernal Eclipse of Ragnarok
+Fixes a few problems in The Infernal Eclipse of Ragnarok when using a multiplayer dedicated server
 
 Fixed Problems: 
 1. Not teleporting to surface because BossRush teleporting to spawn is based on the client and not built for server
@@ -15,6 +15,6 @@ Fixed Problems:
 
 7. Lunatic cultist spawns 2 times on different waves
 
-To Fix: 
+8. it sometimes goes over 100% even before calamatas
 
-1. it sometimes goes over 100% even before calamatas
+To Fix: 

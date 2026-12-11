@@ -9,12 +9,12 @@ Fixed Problems:
 
 4. Bossrush reward given everytime you leave and rejoin
 
-5. Brain of Cthulhu is bugged (Fixed by Removing From BossRush)
+5. Skeletron teleports to you hell and then back
 
-6. Skeletron teleports to you hell and then back
+6. Lunatic cultist spawns 2 times on different waves
 
-7. Lunatic cultist spawns 2 times on different waves
-
-8. it sometimes goes over 100% even before calamatas
+7. it sometimes goes over 100% even before calamatas
 
 To Fix: 
+
+1. Brain of Cthulhu is bugged I think

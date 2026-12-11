@@ -11,7 +11,8 @@ public class DebugBRCompletion : ModPlayer
     {
         if (KitmintysFixes.DebugBRCompletion.JustPressed)
         {
-            Main.NewText(BossRushStage);
+            BossRushStage++;
+            Main.NewText(BossRushStage-1+" to "+BossRushStage);
         }
     }
 }

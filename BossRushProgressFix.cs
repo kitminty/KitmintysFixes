@@ -39,9 +39,6 @@ public class BossRushProgressFix : ModSystem
         
         int killedIndex = Bosses.FindIndex(b => b.EntityID == npc.type || (BossIDsAfterDeath.TryGetValue(b.EntityID, out int[] deathIDs) && deathIDs.Contains(npc.type)));
         
-        KitmintysFixes.Print("Index of just killed: "+killedIndex);
-        KitmintysFixes.Print("BossRush Index: "+BossRushStage);
-
         if (killedIndex != BossRushStage && killedIndex >= 0)
         {
             BossRushStage = killedIndex;

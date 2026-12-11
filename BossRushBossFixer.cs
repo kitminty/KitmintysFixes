@@ -9,12 +9,15 @@ using Terraria.ID;
 using Terraria.ModLoader;
 using CalamityMod.NPCs.ExoMechs;
 using CalamityMod.NPCs.ExoMechs.Apollo;
+using System.Collections;
+using System.Reflection;
+using InfernumMode.Core.OverridingSystem;
 using static CalamityMod.Events.BossRushEvent;
 using static Terraria.ModLoader.ModContent;
 
 namespace KitmintysFixes;
 
-public class BossRushBossRemover : ModSystem
+public class BossRushBossFixer : ModSystem
 {
     public override void PostSetupContent()
     {
@@ -51,6 +54,20 @@ public class BossRushBossRemover : ModSystem
         {
             BossIDsAfterDeath[NPCType<Draedon>()] = exoIDs;
             BossIDsAfterDeath.Remove(NPCType<Apollo>());
+        }
+        
+        foreach (var fieldInfo in typeof(NPCBehaviorOverride).GetFields(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static))
+        {
+            if (fieldInfo.GetValue(null) is IDictionary dict && dict.Contains(NPCID.BrainofCthulhu))
+            {
+                dict.Remove(NPCID.BrainofCthulhu);
+                dict.Remove(NPCID.Creeper);
+                dict.Remove(NPCID.Golem);
+                dict.Remove(NPCID.GolemFistLeft);
+                dict.Remove(NPCID.GolemFistRight);
+                dict.Remove(NPCID.GolemHead);
+                dict.Remove(NPCID.GolemHeadFree);
+            }
         }
     }
 }

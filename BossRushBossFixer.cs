@@ -55,7 +55,10 @@ public class BossRushBossFixer : ModSystem
             BossIDsAfterDeath[NPCType<Draedon>()] = exoIDs;
             BossIDsAfterDeath.Remove(NPCType<Apollo>());
         }
-        
+    }
+    
+    public override void PostAddRecipes()
+    {
         var field = typeof(NPCBehaviorOverride).GetField("BehaviorOverrideSet", BindingFlags.NonPublic | BindingFlags.Static);
         if (field?.GetValue(null) is Array behaviorSet)
         {
@@ -63,6 +66,10 @@ public class BossRushBossFixer : ModSystem
 
             foreach (int id in idsToRemove)
                 behaviorSet.SetValue(null, id);
+        }
+        else
+        {
+            Mod.Logger.Warn("[KitmintysFixes] BehaviorOverrideSet was STILL null in PostAddRecipes :(");
         }
     }
 }

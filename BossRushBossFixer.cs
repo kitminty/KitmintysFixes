@@ -56,20 +56,4 @@ public class BossRushBossFixer : ModSystem
             BossIDsAfterDeath.Remove(NPCType<Apollo>());
         }
     }
-    
-    public override void PostAddRecipes()
-    {
-        var field = typeof(NPCBehaviorOverride).GetField("BehaviorOverrideSet", BindingFlags.NonPublic | BindingFlags.Static);
-        if (field?.GetValue(null) is Array behaviorSet)
-        {
-            int[] idsToRemove = [NPCID.BrainofCthulhu, NPCID.Creeper, NPCID.Golem, NPCID.GolemFistLeft, NPCID.GolemFistRight, NPCID.GolemHead, NPCID.GolemHeadFree];
-
-            foreach (int id in idsToRemove)
-                behaviorSet.SetValue(null, id);
-        }
-        else
-        {
-            Mod.Logger.Warn("[KitmintysFixes] BehaviorOverrideSet was STILL null in PostAddRecipes :(");
-        }
-    }
 }

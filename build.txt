@@ -1,5 +1,5 @@
 displayName = Kitminty's Fixes
 author = Kitminty
-version = 0.1.14
+version = 0.1.15
 modReferences = InfernalEclipseAPI, CalamityMod, InfernumMode
 sortAfter = InfernalEclipseAPI, CalamityMod, InfernumMode

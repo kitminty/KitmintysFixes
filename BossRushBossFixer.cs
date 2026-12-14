@@ -56,18 +56,13 @@ public class BossRushBossFixer : ModSystem
             BossIDsAfterDeath.Remove(NPCType<Apollo>());
         }
         
-        foreach (var fieldInfo in typeof(NPCBehaviorOverride).GetFields(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static))
+        var field = typeof(NPCBehaviorOverride).GetField("BehaviorOverrideSet", BindingFlags.NonPublic | BindingFlags.Static);
+        if (field?.GetValue(null) is Array behaviorSet)
         {
-            if (fieldInfo.GetValue(null) is IDictionary dict && dict.Contains(NPCID.BrainofCthulhu))
-            {
-                dict.Remove(NPCID.BrainofCthulhu);
-                dict.Remove(NPCID.Creeper);
-                dict.Remove(NPCID.Golem);
-                dict.Remove(NPCID.GolemFistLeft);
-                dict.Remove(NPCID.GolemFistRight);
-                dict.Remove(NPCID.GolemHead);
-                dict.Remove(NPCID.GolemHeadFree);
-            }
+            int[] idsToRemove = [NPCID.BrainofCthulhu, NPCID.Creeper, NPCID.Golem, NPCID.GolemFistLeft, NPCID.GolemFistRight, NPCID.GolemHead, NPCID.GolemHeadFree];
+
+            foreach (int id in idsToRemove)
+                behaviorSet.SetValue(null, id);
         }
     }
 }
